@@ -1,0 +1,13 @@
+.appContainer {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.mainContent {
+    flex: 1;
+    /* Header height offset if needed, but for transparent header overlap design we might not want padding-top everywhere. 
+     For now, let's assume home page handles its own hero alignment. */
+    padding-top: 70px;
+}

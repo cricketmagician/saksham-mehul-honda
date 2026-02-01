@@ -1,0 +1,156 @@
+.section {
+    padding: var(--spacing-xxl) var(--spacing-md);
+    background: #EBF5FF;
+    /* Soft Blue for trust */
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xl);
+}
+
+.content {
+    flex: 1;
+}
+
+.label {
+    color: #0066CC;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.content h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: var(--spacing-xs);
+    color: #003366;
+}
+
+.content p {
+    color: #4A6E8C;
+    margin-bottom: var(--spacing-xl);
+}
+
+.features {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.featureItem {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    background: rgba(255, 255, 255, 0.6);
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.icon {
+    color: #0066CC;
+}
+
+.featureItem strong {
+    display: block;
+    font-size: 0.95rem;
+    color: #003366;
+}
+
+.featureItem span {
+    font-size: 0.85rem;
+    color: #557799;
+}
+
+.card {
+    background: white;
+    padding: var(--spacing-xl);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 50, 100, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xl);
+}
+
+.emiHeader span {
+    display: block;
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+    margin-bottom: 4px;
+}
+
+.emiHeader h3 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #0066CC;
+}
+
+.emiHeader small {
+    font-size: 1rem;
+    color: var(--color-text-secondary);
+    font-weight: 500;
+}
+
+.sliderTrack {
+    height: 6px;
+    background: #E0E0E0;
+    border-radius: 3px;
+    position: relative;
+    margin-bottom: 12px;
+}
+
+.sliderFill {
+    width: 60%;
+    height: 100%;
+    background: #0066CC;
+    border-radius: 3px;
+}
+
+.sliderThumb {
+    width: 20px;
+    height: 20px;
+    background: white;
+    border: 3px solid #0066CC;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 60%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.sliderLabels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: var(--color-text-secondary);
+}
+
+.checkBtn {
+    width: 100%;
+    background: #0066CC;
+    color: white;
+    padding: 16px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1rem;
+    box-shadow: 0 4px 15px rgba(0, 102, 204, 0.3);
+}
+
+@media (min-width: 768px) {
+    .container {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .card {
+        flex: 1;
+        max-width: 400px;
+    }
+}

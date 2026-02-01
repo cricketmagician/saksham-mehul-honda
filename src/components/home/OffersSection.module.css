@@ -1,0 +1,99 @@
+.section {
+    padding: var(--spacing-xxl) 0;
+    background: #111;
+    /* Dark contrasting section */
+    color: white;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header {
+    padding: 0 var(--spacing-md) var(--spacing-xl);
+}
+
+.label {
+    color: #FFD700;
+    /* Gold */
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.header h2 {
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.slider {
+    display: flex;
+    gap: var(--spacing-md);
+    overflow-x: auto;
+    padding: 0 var(--spacing-md) var(--spacing-lg);
+    scroll-snap-type: x mandatory;
+}
+
+.card {
+    flex: 0 0 280px;
+    scroll-snap-align: center;
+    background: white;
+    /* Card pops against dark bg */
+    color: black;
+    padding: var(--spacing-xl);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Decorative corner */
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 60px;
+    height: 60px;
+    background: var(--color-honda-red);
+    border-radius: 0 0 0 60px;
+    opacity: 0.1;
+}
+
+.iconWrapper {
+    background: #FFF5F5;
+    color: var(--color-honda-red);
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: var(--spacing-md);
+}
+
+.card h3 {
+    font-size: 1.25rem;
+    font-weight: 800;
+    margin-bottom: var(--spacing-xs);
+}
+
+.card p {
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+    margin-bottom: var(--spacing-lg);
+    line-height: 1.5;
+}
+
+.badge {
+    margin-top: auto;
+    background: #111;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}

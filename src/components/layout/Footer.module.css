@@ -1,0 +1,104 @@
+.footer {
+    background-color: #0A0A0A;
+    color: #888;
+    padding: 60px var(--spacing-md) 100px;
+    /* Space for sticky bar */
+    font-size: 0.9rem;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+}
+
+.column h3 {
+    color: white;
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+}
+
+.column h4 {
+    color: white;
+    font-size: 1rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.tagline {
+    margin-bottom: 20px;
+}
+
+.socials {
+    display: flex;
+    gap: 16px;
+}
+
+.socials a {
+    color: white;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+}
+
+.socials a:hover {
+    opacity: 1;
+}
+
+.links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.links a {
+    color: #888;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.links a:hover {
+    color: var(--color-honda-red);
+}
+
+.contactList {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.contactItem {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: #888;
+    text-decoration: none;
+    line-height: 1.4;
+}
+
+.bottom {
+    max-width: 1200px;
+    margin: 60px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid #222;
+    text-align: center;
+    font-size: 0.8rem;
+    opacity: 0.5;
+}
+
+@media (min-width: 768px) {
+    .footer {
+        padding-bottom: 60px;
+    }
+
+    .container {
+        grid-template-columns: 1.5fr 1fr 1.5fr;
+    }
+
+    .bottom {
+        text-align: left;
+    }
+}
